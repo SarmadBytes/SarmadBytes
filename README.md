@@ -36,6 +36,8 @@ When the platform does not give me the answer, I build the tool — and I publis
 | Prove a firewall rule from every node | [ocp-node-connectivity-checker](https://github.com/SarmadBytes/ocp-node-connectivity-checker) — `oc debug` + curl from all nodes, one summary |
 | Fix a known production problem fast | [openshift-field-notes](https://github.com/SarmadBytes/openshift-field-notes) — real incidents, root cause, exact fix |
 
+**Other tools:** [warp-panel](https://github.com/SarmadBytes/warp-panel) — Windows panel for the official Cloudflare WARP client; gets WARP connected again on DPI-filtered networks (MASQUE over HTTP/2, best endpoint, auto-failover).
+
 <!-- PROJECTS:START -->
 **Tools & field notes**
 
