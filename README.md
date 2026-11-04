@@ -25,6 +25,17 @@ When the platform does not give me the answer, I build the tool — and I publis
 | **AI on OpenShift** | OpenShift AI, NVIDIA GPU Operator, model serving — building it in my own lab |
 
 ## Proof, not slides
+**Start here — day-2 tools from real production work** (each one read-only or dry-run first, tested in CI):
+
+| If you need to… | Tool |
+|---|---|
+| Free disk on nodes hit by `DiskPressure` | [ocp-node-image-prune](https://github.com/SarmadBytes/ocp-node-image-prune) — CRI-O image prune across one or many clusters, before/after HTML report |
+| Run a quarterly access review (PCI-DSS 7.x) | [openshift-rbac-auditor](https://github.com/SarmadBytes/openshift-rbac-auditor) — who has Edit/View in every project, LDAP aliases resolved, evidence kept |
+| Find who really uses your ODF storage | [odf-storage-usage-report](https://github.com/SarmadBytes/odf-storage-usage-report) — real bytes used per PVC and project, near-full and resize lists |
+| Show management months of capacity trend | [ocp-capacity-reporter](https://github.com/SarmadBytes/ocp-capacity-reporter) — Prometheus + API data to one HTML capacity report |
+| Prove a firewall rule from every node | [ocp-node-connectivity-checker](https://github.com/SarmadBytes/ocp-node-connectivity-checker) — `oc debug` + curl from all nodes, one summary |
+| Fix a known production problem fast | [openshift-field-notes](https://github.com/SarmadBytes/openshift-field-notes) — real incidents, root cause, exact fix |
+
 <!-- PROJECTS:START -->
 **Tools & field notes**
 
@@ -90,7 +101,7 @@ flowchart LR
 ## Now
 <!-- NOW:START -->
 - 🔧 Building: OpenShift AI + NVIDIA GPU Operator on Single-Node OpenShift
-- 📦 Shipping: one cleaned-up tool or "for OpenShift" port every week
+- 📦 Shipped: 5 day-2 tools (Nov 2026) · next: OpenShift security baseline (PCI-DSS control map) and a GitOps + ACM starter
 - 🎓 Studying: RHCA in OpenShift track (EX280 → EX380), NVIDIA NCA-AIIO
 <!-- NOW:END -->
 
