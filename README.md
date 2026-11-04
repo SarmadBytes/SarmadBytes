@@ -30,6 +30,10 @@ When the platform does not give me the answer, I build the tool — and I publis
 
 | Project | What it does | Stack | ★ | Updated |
 |---|---|---|---|---|
+| [ocp-capacity-reporter](https://github.com/SarmadBytes/ocp-capacity-reporter) | OpenShift capacity report from Prometheus + API data: CPU, memory, storage per node and namespace over months, one HTML report | capacity-planning, monitoring, openshift, prometheus, python | 0 | 2026-11-04 |
+| [openshift-rbac-auditor](https://github.com/SarmadBytes/openshift-rbac-auditor) | Quarterly access review for OpenShift: who has Edit/View in every project, LDAP aliases resolved, groups expanded, raw JSON kept as evidence | access-review, compliance, ldap, openshift, python, rbac, se | 0 | 2026-11-04 |
+| [odf-storage-usage-report](https://github.com/SarmadBytes/odf-storage-usage-report) | Real PVC usage per project on OpenShift Data Foundation: read-only, kubelet stats + CephCluster status, near-full and resize lists | ceph, day2-operations, kubernetes, odf, openshift, python, s | 0 | 2026-11-04 |
+| [ocp-node-image-prune](https://github.com/SarmadBytes/ocp-node-image-prune) | Free disk on OpenShift nodes: prune unused CRI-O images across one or many clusters, dry run first, HTML before/after report | cri-o, day2-operations, disk-pressure, kubernetes, openshift | 0 | 2026-11-04 |
 | [ocp-node-connectivity-checker](https://github.com/SarmadBytes/ocp-node-connectivity-checker) | Check network reachability from every OpenShift node to a destination in one run (oc debug + curl), with logs and a summary table | bash, day2-operations, kubernetes, networking, openshift | 0 | 2026-10-05 |
 | [openshift-field-notes](https://github.com/SarmadBytes/openshift-field-notes) | Real OpenShift production problems and how they were fixed: SCC, certificates, upgrades, nodes, storage | kubernetes, openshift, red-hat, runbooks, troubleshooting | 0 | 2026-10-05 |
 <!-- PROJECTS:END -->
@@ -91,4 +95,4 @@ flowchart LR
 <!-- NOW:END -->
 
 ---
-<sub>OpenShift is a trademark of Red Hat, LLC. Kubernetes is a registered trademark of The Linux Foundation. Personal profile — not affiliated with either. · Last updated: <!-- DATE:START -->2026-10-05<!-- DATE:END --></sub>
+<sub>OpenShift is a trademark of Red Hat, LLC. Kubernetes is a registered trademark of The Linux Foundation. Personal profile — not affiliated with either. · Last updated: <!-- DATE:START -->2026-11-04<!-- DATE:END --></sub>
