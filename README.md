@@ -16,7 +16,7 @@ When the platform does not give me the answer, I build the tool — and I publis
 ## How I can help
 | You need | What I do |
 |---|---|
-| **A new or rebuilt cluster** | OpenShift 4.x on bare metal, vSphere or SNO — HA/DR design, install, hand-over runbooks |
+| **A new or rebuilt cluster** | OpenShift 4.x and 5 on bare metal, vSphere or SNO — HA/DR design, install, hand-over runbooks |
 | **Safe upgrades** | upgrade-path planning, operator-catalog checks, pre-checks and rollback plan |
 | **Security & audit** | SCC / restricted-v2, RBAC + LDAP access reviews, NetworkPolicy segmentation, certificate lifecycle, PCI-DSS / SAMA evidence |
 | **Many clusters** | Advanced Cluster Management, Advanced Cluster Security, OpenShift GitOps (Argo CD) |
@@ -34,6 +34,7 @@ When the platform does not give me the answer, I build the tool — and I publis
 | Find who really uses your ODF storage | [odf-storage-usage-report](https://github.com/SarmadBytes/odf-storage-usage-report) — real bytes used per PVC and project, near-full and resize lists |
 | Show management months of capacity trend | [ocp-capacity-reporter](https://github.com/SarmadBytes/ocp-capacity-reporter) — Prometheus + API data to one HTML capacity report |
 | Prove a firewall rule from every node | [ocp-node-connectivity-checker](https://github.com/SarmadBytes/ocp-node-connectivity-checker) — `oc debug` + curl from all nodes, one summary |
+| Run OpenShift 5.0 on your Windows laptop | [openshift-local-crc-windows-install-guide](https://github.com/SarmadBytes/openshift-local-crc-windows-install-guide) — tested OpenShift Local (CRC) install on Windows 11 + Hyper-V: every command, real logs, CPU/RAM resize, fixes |
 | Fix a known production problem fast | [openshift-field-notes](https://github.com/SarmadBytes/openshift-field-notes) — real incidents, root cause, exact fix |
 
 **Other tools:** [warp-panel](https://github.com/SarmadBytes/warp-panel) — Windows panel for the official Cloudflare WARP client; gets WARP connected again on DPI-filtered networks (MASQUE over HTTP/2, best endpoint, auto-failover).
@@ -53,11 +54,6 @@ When the platform does not give me the answer, I build the tool — and I publis
 <!-- PROJECTS:END -->
 
 **Making open-source tools run on OpenShift.** Many popular projects break under OpenShift's `restricted-v2` SCC (random UIDs, no root). I fix that upstream where I can, and publish "for OpenShift" versions with full credit where I can't.
-
-### Upstream contributions
-<!-- CONTRIB:START -->
-_First upstream pull requests coming this month — OpenShift docs, llm-d, KubeArmor._
-<!-- CONTRIB:END -->
 
 ### Latest field notes
 Real production problems and exactly how they were fixed → [openshift-field-notes](https://github.com/SarmadBytes/openshift-field-notes)
@@ -90,12 +86,17 @@ flowchart LR
     end
     GPU --> SNO
   end
-  DEV["Legion workstation<br/>oc · Ansible · Python"] -->|GitOps| GITOPS
+  subgraph LAP["Workstation · Windows 11 + Hyper-V"]
+    direction TB
+    DEV["oc · Ansible · Python"]
+    CRC["OpenShift Local 5.0 (CRC)<br/>daily learning cluster · 24 vCPU / 32 GiB"]
+  end
+  DEV -->|GitOps| GITOPS
   SANDBOX["Red Hat Developer Sandbox<br/>restricted-v2 tests"] -.-> DEV
 ```
 
 ## Toolbox
-- **Platform:** OpenShift 4.x · Kubernetes · ACM · ACS · ODF/Ceph · Quay · OpenShift Virtualization · RHV
+- **Platform:** OpenShift 4.x and 5 · OpenShift Local (CRC) · Kubernetes · ACM · ACS · ODF/Ceph · Quay · OpenShift Virtualization · RHV
 - **Delivery:** Argo CD · Tekton · Helm · Kustomize · Ansible/AAP · Terraform · GitHub Actions
 - **Observe & secure:** Prometheus/PromQL · Grafana · Dynatrace · ELK · SCC · NetworkPolicy · Keycloak
 - **Code:** Python · Bash · YAML
@@ -104,7 +105,7 @@ flowchart LR
 ## Now
 <!-- NOW:START -->
 - 🔧 Building: OpenShift AI + NVIDIA GPU Operator on Single-Node OpenShift
-- 📦 Shipped: 5 day-2 tools (Nov 2026) · next: OpenShift security baseline (PCI-DSS control map) and a GitOps + ACM starter
+- 📦 Shipped: 7 public OpenShift repos — 5 day-2 tools, AI-agent runbooks and an OpenShift Local 5.0 install guide (Nov–Dec 2026) · next: OpenShift security baseline (PCI-DSS control map) and a GitOps + ACM starter
 - 🎓 Studying: RHCA in OpenShift track (EX280 → EX380), NVIDIA NCA-AIIO
 <!-- NOW:END -->
 

@@ -56,7 +56,8 @@ def contrib(limit=8):
     for it in res.get("items", [])[:limit]:
         repo = it["repository_url"].split("/repos/")[1]
         out.append(f"- [{repo}](https://github.com/{repo}) — [{it['title']}]({it['html_url']}) · merged {(it.get('pull_request') or {}).get('merged_at', it['closed_at'])[:10]}")
-    return "\n".join(out) or "_First upstream pull requests coming this month — OpenShift docs, llm-d, KubeArmor._"
+    # Section is shown only once a CONTRIB block is added back to README (after the first merged PR).
+    return "\n".join(out) or "_No merged upstream pull requests yet._"
 
 
 def notes(limit=7):
