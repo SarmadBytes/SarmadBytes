@@ -44,6 +44,7 @@ When the platform does not give me the answer, I build the tool — and I publis
 
 | Project | What it does | Stack | ★ | Updated |
 |---|---|---|---|---|
+| [openshift-local-crc-windows-install-guide](https://github.com/SarmadBytes/openshift-local-crc-windows-install-guide) | How to install Red Hat OpenShift Local (CRC) on Windows 11 with Hyper-V — tested step-by-step guide for OpenShift 5.0: commands, real install logs, CPU/RAM resize, troubleshooting, cluster snapshot script | codeready-containers, crc, devops, ex280, hyper-v, install-g | 0 | 2026-12-01 |
 | [openshift-agent-runbooks](https://github.com/SarmadBytes/openshift-agent-runbooks) | Read-only-first OpenShift troubleshooting runbooks an AI agent (Claude Code, Codex, Gemini CLI) can follow on production clusters: cluster check, ask-first changes, full audit trail | ai-agents, claude-code, day2-operations, kubernetes, openshi | 0 | 2026-11-27 |
 | [openshift-rbac-auditor](https://github.com/SarmadBytes/openshift-rbac-auditor) | Quarterly access review for OpenShift: who has Edit/View in every project, LDAP aliases resolved, groups expanded, raw JSON kept as evidence | access-review, compliance, ldap, openshift, python, rbac, se | 0 | 2026-11-04 |
 | [ocp-capacity-reporter](https://github.com/SarmadBytes/ocp-capacity-reporter) | OpenShift capacity report from Prometheus + API data: CPU, memory, storage per node and namespace over months, one HTML report | capacity-planning, monitoring, openshift, prometheus, python | 0 | 2026-11-04 |
@@ -110,4 +111,4 @@ flowchart LR
 <!-- NOW:END -->
 
 ---
-<sub>OpenShift is a trademark of Red Hat, LLC. Kubernetes is a registered trademark of The Linux Foundation. Personal profile — not affiliated with either. · Last updated: <!-- DATE:START -->2026-11-30<!-- DATE:END --></sub>
+<sub>OpenShift is a trademark of Red Hat, LLC. Kubernetes is a registered trademark of The Linux Foundation. Personal profile — not affiliated with either. · Last updated: <!-- DATE:START -->2026-12-01<!-- DATE:END --></sub>
