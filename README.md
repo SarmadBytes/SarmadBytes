@@ -37,7 +37,7 @@ When the platform does not give me the answer, I build the tool — and I publis
 | Run OpenShift 5.0 on your Windows laptop | [openshift-local-crc-windows-install-guide](https://github.com/SarmadBytes/openshift-local-crc-windows-install-guide) — tested OpenShift Local (CRC) install on Windows 11 + Hyper-V: every command, real logs, CPU/RAM resize, fixes |
 | Fix a known production problem fast | [openshift-field-notes](https://github.com/SarmadBytes/openshift-field-notes) — real incidents, root cause, exact fix |
 
-**Other tools:** [warp-panel](https://github.com/SarmadBytes/warp-panel) — Windows panel for the official Cloudflare WARP client; gets WARP connected again on DPI-filtered networks (MASQUE over HTTP/2, best endpoint, auto-failover).
+**Other tools:** [warp-panel](https://github.com/SarmadBytes/warp-panel) — Windows panel for the official Cloudflare WARP client; gets WARP connected again on DPI-filtered networks (WireGuard via Cloudflare Karachi, full server test, auto-fix), plus an [Android guide](https://github.com/SarmadBytes/warp-panel/tree/main/phone) (WG Tunnel, 38.8 / 37.2 Mbps on a Lahore line).
 
 <!-- PROJECTS:START -->
 **Tools & field notes**
