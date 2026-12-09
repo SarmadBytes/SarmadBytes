@@ -13,16 +13,18 @@ I design, run and fix **production Red Hat OpenShift** where downtime and audit 
 
 When the platform does not give me the answer, I build the tool — and I publish what I learn here.
 
+> **Open to work (Dec 2026):** OpenShift consultant, architect and platform-engineering roles — fully remote (UTC+5), Saudi Arabia, UAE, or the UK with sponsorship. Full-time or contract. **Available immediately** → [LinkedIn](https://www.linkedin.com/in/gotosarmadahsan) · [CV](./cv/Sarmad_Ahsan_CV.pdf)
+
 ## How I can help
 | You need | What I do |
 |---|---|
 | **A new or rebuilt cluster** | OpenShift 4.x and 5 on bare metal, vSphere or SNO — HA/DR design, install, hand-over runbooks |
 | **Safe upgrades** | upgrade-path planning, operator-catalog checks, pre-checks and rollback plan |
 | **Security & audit** | SCC / restricted-v2, RBAC + LDAP access reviews, NetworkPolicy segmentation, certificate lifecycle, PCI-DSS / SAMA evidence |
-| **Many clusters** | Advanced Cluster Management, Advanced Cluster Security, OpenShift GitOps (Argo CD) |
+| **Many clusters** | Advanced Cluster Management and Quay sizing, GitOps with Argo CD |
 | **Storage** | OpenShift Data Foundation (Ceph) — replacing NFS/SAN, capacity and S3 |
 | **Apps & middleware on OpenShift** | Keycloak / Red Hat SSO, 3scale, AMQ, IBM Cloud Pak — platform-side deployment and troubleshooting |
-| **AI on OpenShift** | OpenShift AI, NVIDIA GPU Operator, model serving — building it in my own lab |
+| **AI on OpenShift** | OpenShift AI, NVIDIA GPU Operator + Node Feature Discovery, small models (NVIDIA Nemotron) on vLLM — building it now in my own lab |
 
 ## Proof, not slides
 **Start here — day-2 tools from real production work** (each one read-only or dry-run first, tested in CI):
